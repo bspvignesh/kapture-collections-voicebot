@@ -22,7 +22,7 @@ kapture-collections-voicebot/
     └── test_cases.json
 ```
 
-## Run Flask
+## Run the Project Folder with the FOllowing Commands
 ```bash
 cd mock-server
 python -m venv .venv
