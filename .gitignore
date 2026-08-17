@@ -1,0 +1,4 @@
+mock-server/.venv/
+mock-server/__pycache__/
+.env
+*.pyc
